@@ -9,5 +9,3 @@ Knowing some python is gonna be very useful for this class. If you are unfamilia
             - Click the link above. Under the directory `notebooks/libraries`, you can find many notebooks for different python packages. I would go over...
                 -  `matplotlib`: a package for plotting data. 
                 -  `numpy`: a package for scientific computing. 
-                -  `Scikit-learn`: a package for machine learning. 
-
